@@ -1,0 +1,2 @@
+# Agro-Trust-MRV-An-Integrated-Farmer-Centric-Digital-Platform-for-Carbon-Monitoring
+AgroTrust MRV is a hybrid, digital-first platform that tackles cost, complexity, and connectivity barriers preventing smallholder farmers from joining carbon markets. Using offline-first mobile apps, AI-driven remote sensing, and blockchain integrity, it lowers costs, boosts transparency, and helps farmers access climate finance.
